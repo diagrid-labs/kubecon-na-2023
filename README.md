@@ -1,3 +1,6 @@
+> **Archived.** This repo is no longer maintained.
+> There is no replacement.
+
 # Diagrid @ KubeCon & AppDeveloperCon Chicago 2023
 
 1. [AppDeveloperCon](#1-appdevelopercon)
